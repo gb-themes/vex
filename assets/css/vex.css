@@ -109,7 +109,8 @@
 
   /* Showcase: full-width sage band (border-image paints past the container without causing a scrollbar); white text,
      a tilted photo on a stack of paper, arrows at the band's edges on wide screens */
-  .gb-showcase { margin-block: -1.75rem 0; /* = main's py-8, so the band meets the header */ padding-block: 2.75rem 6.5rem; color: #f3f6ef;
+  .gb-showcase { background-color: var(--gb-sage); /* same colour as the band: contrast checkers do not read border-image */
+    margin-block: -1.75rem 0; /* = main's py-8, so the band meets the header */ padding-block: 2.75rem 6.5rem; color: #f3f6ef;
     border-image: linear-gradient(color-mix(in oklab, var(--gb-sage), white 3%), var(--gb-sage) 55%, color-mix(in oklab, var(--gb-sage), black 14%)) fill 0 / 0 / 0 100vmax; }
   .gb-slide { display: grid; gap: 2rem; align-items: center; padding: .5rem .75rem; }
   @media (width >= 768px) { .gb-slide { grid-template-columns: 1.1fr 1fr; } .gb-slide > .gb-frame { order: -1; } }
@@ -224,6 +225,7 @@
   .gb-round svg { inline-size: 1.125rem; block-size: 1.125rem; }
   .gb-credit { color: #a3a89a; font-size: .8125rem; }
   .gb-foot-low a:not(.btn) { color: var(--gb-on-dark-link); text-decoration: none; }
+  .gb-foot-low .gb-credit a:not(.btn) { text-decoration: underline; } /* in a line of text, colour alone must not mark a link */
   /* Login dialog: a dark paper card lifted well above the page */
   .gb-login-dialog { padding: 0; border: 0; background: transparent; inline-size: min(22rem, calc(100vw - 2rem)); overflow: visible; box-shadow: none; }
   .gb-login-dialog > .gb-panel { border-radius: 10px; box-shadow: 0 0 0 1px light-dark(rgb(255 255 255 / 60%), rgb(255 255 255 / 22%)), 0 28px 60px -12px rgb(0 0 0 / 75%); }
