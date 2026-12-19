@@ -4,6 +4,8 @@ A free Bootstrap 6 theme for company sites. Services, a case study, about, team,
 
 **[See the live demo](https://gb-themes.github.io/vex/)** · [Download the latest release](https://github.com/gb-themes/vex/releases/latest)
 
+For the back office behind the site there is [Vex Admin](https://github.com/gb-themes/vex-admin) in the same look ([demo](https://gb-themes.github.io/vex-admin/)).
+
 ## What you get
 
 - 28 ready pages: home, services, case study, about, team, careers, blog, article, contact, newsletter, search, archive, profile, sign-in and password pages, legal pages, a brand page and a 404
